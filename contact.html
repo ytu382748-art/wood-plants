@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CONTACT | GREEN WOOD</title>
+
+    <meta
+        name="description"
+        content="GREEN WOODへのお問い合わせページです。"
+    >
+
+    <link rel="icon" href="images/favicon.png">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+
+<header class="header inner-page-header">
+
+    <div class="header-inner">
+
+        <a href="index.html" class="logo">
+            <span>GREEN</span>
+            <span>WOOD</span>
+        </a>
+
+        <nav class="nav">
+
+            <a href="index.html#about">ABOUT</a>
+            <a href="index.html#plants">PLANTS</a>
+            <a href="index.html#life">LIFE STYLE</a>
+            <a href="index.html#access">ACCESS</a>
+
+        </nav>
+
+        <button class="hamburger" aria-label="メニューを開く">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <section class="contact-page">
+
+        <div class="container">
+
+            <div class="contact-page-header fade-in">
+
+                <p class="section-label">
+                    CONTACT
+                </p>
+
+                <h1>
+                    お問い合わせ
+                </h1>
+
+                <p>
+                    GREEN WOODへのお問い合わせはこちらから。
+                </p>
+
+            </div>
+
+
+            <form class="contact-form" action="#" method="post">
+
+                <div class="form-group">
+
+                    <label for="name">
+                        お名前
+                        <span>必須</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="山田 太郎"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        メールアドレス
+                        <span>必須</span>
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@example.com"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">
+                        件名
+                    </label>
+
+                    <select id="subject" name="subject">
+
+                        <option value="">
+                            選択してください
+                        </option>
+
+                        <option value="plant">
+                            植物について
+                        </option>
+
+                        <option value="shop">
+                            ショップについて
+                        </option>
+
+                        <option value="other">
+                            その他
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        お問い合わせ内容
+                        <span>必須</span>
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="8"
+                        placeholder="お問い合わせ内容をご入力ください"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="form-button">
+                    SEND MESSAGE
+                    <span>→</span>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="footer-inner">
+
+        <div class="footer-logo">
+            GREEN<br>
+            WOOD
+        </div>
+
+        <div class="footer-nav">
+
+            <a href="index.html">HOME</a>
+            <a href="index.html#plants">PLANTS</a>
+            <a href="contact.html">CONTACT</a>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © GREEN WOOD
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
