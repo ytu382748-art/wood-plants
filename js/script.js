@@ -116,7 +116,7 @@ const plantData = {
     monstera: {
         name: "MONSTERA",
         japanese: "モンステラ",
-        image: "images/plant01.svg",
+        image: "images/plant01.jpg",
         description:
             "大きな葉と特徴的な切れ込みが魅力のモンステラ。室内でも育てやすく、インテリアグリーンとして人気の植物です。",
         light: "明るい日陰",
@@ -127,7 +127,7 @@ const plantData = {
     umbellata: {
         name: "FICUS",
         japanese: "ウンベラータ",
-        image: "images/plant02.svg",
+        image: "images/plant02.jpg",
         description:
             "ハート型の大きな葉が美しいウンベラータ。ナチュラルなインテリアとの相性が良い植物です。",
         light: "明るい場所",
@@ -138,7 +138,7 @@ const plantData = {
     olive: {
         name: "OLIVE",
         japanese: "オリーブ",
-        image: "images/plant03.svg",
+        image: "images/plant03.jpg",
         description:
             "細かな葉と落ち着いた色合いが魅力のオリーブ。空間に爽やかな印象を与えてくれます。",
         light: "日当たりの良い場所",
@@ -149,7 +149,7 @@ const plantData = {
     pothos: {
         name: "POTHOS",
         japanese: "ポトス",
-        image: "images/plant04.svg",
+        image: "images/plant04.jpg",
         description:
             "丈夫で育てやすく、初めて植物を育てる方にもおすすめのポトス。明るい葉色が空間を彩ります。",
         light: "明るい日陰",
